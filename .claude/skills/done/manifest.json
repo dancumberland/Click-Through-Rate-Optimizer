@@ -1,0 +1,22 @@
+{
+  "bundle": "a0eaedccf6ba7c2d917204d52960ed9ddf1da23c20b5b1064ce01d8016f645bc",
+  "files": {
+    ".agents/skills/done/SKILL.md": "7116641cb136ab5d6b28ba0cc65bd4eec9b1f6730b9871dda84adcf90088a389",
+    ".claude/skills/done/SKILL.md": "adaea16dbc1e939bf2d1ab07c3b68b748b2a85fb0ca78c4ed2e884f7f2cbe3da",
+    ".claude/skills/done/references/continuation.md": "6236b5d9556e1afa3066e39b558ab90071d785c5ba56896a892264ba94a81b6c",
+    ".claude/skills/done/references/deliverables.md": "8a688d7ac909922228127afd8fc58a69615d4a88de48f2ed654de9f64788ce8d",
+    ".claude/skills/done/references/done.md": "cfa4236e1cd36c63addbcde9078928a87d69ef6d7cd8958c1000c6a008a6f937",
+    ".claude/skills/done/references/log-session.md": "efa7d3064fc65a9cfe3f945e4fc2be150e455e6c82d15335e46f6e9691896907",
+    ".claude/skills/done/scripts/check_bundle.py": "7b2d3ddada285d84f6e69931164d77e5e2600513bd48e14ba0ab06927a8d53fc",
+    ".github/workflows/shared-done-integrity.yml": "a262300b89d28268a2ddd30ffe85f7de46df25d210cea5094ce9089bb1b28ab1"
+  },
+  "publisher": "dcl-shared-done",
+  "schema": 1,
+  "sources": {
+    "adapter": "46ddf678eb1e7521281c969a65507631c4a1ded1a920a63f761e8dcc0f7c652e",
+    "closeout": "1e0f4e4a8ea44bfa7521fa2b1dfa2195a661aa9314133d2633777341d70209c1",
+    "continuation": "06e26a71ff50c6b745bcf89b32784db2831c29249cdec68273191ef6a3721ca5",
+    "deliverables": "ac4466a069131dfe8788cfa20a5ff791e8bdba251e60c275c97c4d796b4529ce",
+    "done": "098a0642279659ccf323e0a4f1d8ab610122d2e4471b8fc4c221bbc65ed2a893"
+  }
+}
