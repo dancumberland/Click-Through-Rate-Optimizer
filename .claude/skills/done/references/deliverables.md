@@ -11,7 +11,7 @@ Use this protocol for authorized saved deliverables. It never turns a conversati
 
 ## Audio overviews — private Audiobookshelf delivery
 
-the user's standing instruction, November 29, 2026: a request to “make an audio overview” includes delivery to his private Audiobookshelf **Project Briefings** library, plus the local audio and a direct item link. Follow [Audio overview delivery](../AUDIO_OVERVIEW_DELIVERY.md). Reuse reviewed audio when available; do not stop at a locally generated file or ask for a routine destination opt-in. Verify the live Dan-only access boundary before transfer, then the exact indexed item and authenticated audio serving before calling it delivered. Preserve explicit local-only/source restrictions and separate cloud-generation permissions. A request for another destination takes precedence.
+the user's standing instruction, November 29, 2026: a request to “make an audio overview” includes delivery to his private Audiobookshelf **Project Briefings** library, plus the local audio and a direct item link. Follow Audio overview delivery (conditional project resource: `AUDIO_OVERVIEW_DELIVERY.md`). Reuse reviewed audio when available; do not stop at a locally generated file or ask for a routine destination opt-in. Verify the live Dan-only access boundary before transfer, then the exact indexed item and authenticated audio serving before calling it delivered. Preserve explicit local-only/source restrictions and separate cloud-generation permissions. A request for another destination takes precedence.
 
 ## Markdown currency
 
@@ -49,6 +49,6 @@ For each current output, show its purpose, exact version/date when relevant, sta
 
 ## Setup and maintenance
 
-When project-level navigation is warranted under the scope above, instantiate [START_HERE.template.html](START_HERE.template.html), replace its placeholders, and populate only verified links. Copy [HUMAN_DELIVERABLES_INSTRUCTIONS.md](HUMAN_DELIVERABLES_INSTRUCTIONS.md) into the project's canonical instruction source. Generic project setup and client activation both inherit this contract. The installed `_template/` instruction stub carries the same contract; this file remains the authority.
+When project-level navigation is warranted under the scope above, instantiate START_HERE.template.html (conditional project resource: `START_HERE.template.html`), replace its placeholders, and populate only verified links. Copy HUMAN_DELIVERABLES_INSTRUCTIONS.md (conditional project resource: `HUMAN_DELIVERABLES_INSTRUCTIONS.md`) into the project's canonical instruction source. Generic project setup and client activation both inherit this contract. The installed `_template/` instruction stub carries the same contract; this file remains the authority.
 
 This is a file-layout and completion protocol. It adds no daemon, schedule, external index, or notification channel. Existing project owners maintain their entry point as part of delivering the work.
