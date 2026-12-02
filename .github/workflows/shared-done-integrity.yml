@@ -1,0 +1,18 @@
+# dcl-shared-done: generated; edit the canonical source
+name: Shared done integrity
+on:
+  pull_request:
+    paths: [".claude/skills/done/**", ".agents/skills/done/**", ".github/workflows/shared-done-integrity.yml"]
+  push:
+    paths: [".claude/skills/done/**", ".agents/skills/done/**", ".github/workflows/shared-done-integrity.yml"]
+permissions:
+  contents: read
+jobs:
+  verify-shared-done:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - run: python3 .claude/skills/done/scripts/check_bundle.py
