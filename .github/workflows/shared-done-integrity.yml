@@ -12,7 +12,32 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 3
     steps:
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
-        with:
-          persist-credentials: false
+      - name: Read the exact bundle from this commit
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import base64
+          import json
+          import os
+          from pathlib import Path
+          from urllib.parse import quote
+          from urllib.request import Request, urlopen
+          paths = ['.claude/skills/done/SKILL.md', '.agents/skills/done/SKILL.md', '.claude/skills/done/references/done.md', '.claude/skills/done/references/log-session.md', '.claude/skills/done/references/deliverables.md', '.claude/skills/done/references/continuation.md', '.claude/skills/done/scripts/check_bundle.py', '.github/workflows/shared-done-integrity.yml', '.claude/skills/done/manifest.json']
+          for name in paths:
+              endpoint = (os.environ["GITHUB_API_URL"] + "/repos/"
+                          + os.environ["GITHUB_REPOSITORY"] + "/contents/"
+                          + quote(name, safe="/") + "?ref=" + quote(os.environ["GITHUB_SHA"], safe=""))
+              request = Request(endpoint, headers={
+                  "Authorization": "Bearer " + os.environ["GH_TOKEN"],
+                  "Accept": "application/vnd.github+json",
+              })
+              with urlopen(request, timeout=30) as response:
+                  blob = json.load(response)
+              assert blob["type"] == "file" and blob["encoding"] == "base64"
+              assert blob["path"] == name and blob["size"] < 1000000
+              target = Path(name)
+              target.parent.mkdir(parents=True, exist_ok=True)
+              target.write_bytes(base64.b64decode(blob["content"]))
+          PY
       - run: python3 .claude/skills/done/scripts/check_bundle.py
