@@ -13,4 +13,4 @@ This is the shared session-closeout skill. Discussing, installing or editing thi
 4. This shared `/done` takes the session-closeout meaning even where a legacy `.claude/commands/done.md` has a different task meaning. Preserve that file; do not mutate its task system. For formal closeout only, the shared exact last-two-line contract takes precedence over an ordinary response reminder/footer. Other responses keep the repository's normal format.
 5. Prefer a newer, fully released local shared closeout when it is available and verified against its managed release. A cloud checkout uses this complete bundled projection. Never copy or edit the procedure into this adapter; update its canonical source and let the publisher regenerate the projection.
 
-Bundle: `0dd4d0fb2c70f1bab7f6049d3d0d8fa042d80b5cbab9a831b7c7681eab206292`. The manifest records source and output hashes. Publication does not itself authorize a send, deployment, task mutation, or deletion.
+Bundle: `1e0d3036135a3b6969515503c4ceeead911445672394dcf133c1827fd991b5e5`. The manifest records source and output hashes. Publication does not itself authorize a send, deployment, task mutation, or deletion.
