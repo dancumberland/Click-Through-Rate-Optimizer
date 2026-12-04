@@ -111,7 +111,7 @@ For every touched repository:
 
 For anything needing observation over time, apply `.claude/skills/done/references/continuation.md` before claiming implementation complete. Verify a named agent owner, executable return trigger, actual completed-work signal, due/grace interval, independently scheduled missed-follow-up detector, tested failure/alert/recovery path, monitor-loss coverage and finite evaluation/next disposition. The detector must catch a never-run first follow-up; neither a schedule/configuration timestamp nor a human noticing a missing digest is proof. Preserve outbound/credential/source authority: prepare a concrete approval item where required, retain agent-owned repair/resume state, and label any unverified route uncommissioned. the user must never have to remember, reconstruct evidence or return to start the next phase.
 
-**Sweeper-pending (a third passing state).**  The PR sweeper (`Project_Management/fleet-watchdog/pr_sweeper.py`; see `CoreContext/Systems/SYSTEMS.md`) merges clean agent PRs every 15 minutes, so closeout often runs first.  Step 2 may then be replaced by this live check, never assumed:
+**Sweeper-pending (a third passing state).**  The PR sweeper (`Project_Management/fleet-watchdog/pr_sweeper.py`; see `CoreContext/8_Systems/SYSTEMS.md`) merges clean agent PRs every 15 minutes, so closeout often runs first.  Step 2 may then be replaced by this live check, never assumed:
 
 - every owned change is committed; after a fetch, `HEAD` equals `@{upstream}`;
 - `gh pr view <N> --repo <owner/name> --json state,isDraft,mergeable,mergeStateStatus,statusCheckRollup,headRefOid` shows open, not draft, `MERGEABLE`, `CLEAN`, no failing check, and the pushed commit;
