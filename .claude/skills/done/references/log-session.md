@@ -125,6 +125,8 @@ Scoped completion may pass with disclosed unrelated state only when evidence sho
 
 ## 7. Report
 
+**Settle the T3 thread (the user, 2026-12-17).**  When the gate passes, the session runs in a T3 Code thread, and the user ran `/done` or `/log-session` himself, call `t3_thread_organize` with `action: "settle"` and no `threadId` just before the final report.  Load the tool first if it is deferred.  T3 settles the thread when the turn ends; nothing is deleted, and a new message brings it back.  Leave the thread open when the gate fails, a question or approval here still needs the user, work or monitoring is still running here, the user asked to keep it open, or this is a subagent or child thread.  If the call fails, say so in one line; it never changes the verdict.  Outside T3 Code, skip this silently.
+
 State the outcome first, then the most important evidence and any preserved unrelated state.  Give two or three concrete next steps only when useful.  Keep git housekeeping out of the report (the user, 2026-12-01): say what changed in plain words, not branches, commits, pull requests or merges, and mention git only when the user must act.
 
 If the gate fails, end with exactly:
