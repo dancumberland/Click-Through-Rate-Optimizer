@@ -5,7 +5,7 @@ description: Confirm the requested work is finished, then close the scoped unit:
 <!-- DCL-SOURCE:dcl.agent.closeout@1 -->
 # Shared session closeout
 
-**Closing lines (read first).**  Every `/done` and `/log-session` turn ends with one of these exact pairs as its last two non-empty lines.  Any text may come before the pair; nothing comes after it.  Step 7 governs which pair applies and what the report must say; if this summary and step 7 ever differ, step 7 wins.  A Stop gate blocks a closeout turn that ends any other way.
+**Closing lines (read first).**  Every `/done` and `/log-session` turn ends with one of these exact pairs as its last two non-empty lines.  Any text may come before the pair; nothing comes after it.  Leave a blank line between the two so the last line always shows on its own line.  Step 7 governs which pair applies and what the report must say; if this summary and step 7 ever differ, step 7 wins.  A Stop gate blocks a closeout turn that ends any other way.
 
 If the gate fails, end with these two lines and print no DONE marker anywhere:
 
