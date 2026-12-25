@@ -22,6 +22,8 @@ If every gate passes except a change still waiting on the automatic merge (sweep
 🏁 DONE! COMMITTED + PUSHED (finishing on its own, no log needed)! 🙌
 ```
 
+In a chat a scheduled job reuses, that green line starts `🟢 Safe to close, don't archive — saved;` instead (step 7).
+
 If the full scoped gate passes, end with the green line, then the first marker when a session log was written or the second when none was:
 
 ```text
@@ -144,6 +146,8 @@ If every other step-6 gate passes and the only difference is that a touched repo
 `🏁 DONE! SESSION LOGGED + COMMITTED + PUSHED (finishing on its own)! 🙌` when a log was written, or `🏁 DONE! COMMITTED + PUSHED (finishing on its own, no log needed)! 🙌` when none was.
 
 Say in plain words that the change is not live yet and will finish on its own; keep pull request numbers, branches and repository names out of the report.  Never say or imply it has landed, merged, or gone live until it has.  If more than one touched repository is sweeper-pending, name each change on the green line.
+
+**Chats a scheduled job reuses (the user, 2026-12-24).**  If this chat opened with a scheduled job's prompt, or `list_scheduled_tasks` shows an enabled task tied to this thread, the job will run here again.  Whether it survives its chat being archived is untested, so never call the chat safe to archive.  Put this line directly above the closing pair, green or red: `💬 Chat: don't archive before <date the job ends>`, or `💬 Chat: don't archive while <job> runs` when it has no end date.  On the sweeper-pending line, write `Safe to close, don't archive` in place of `Safe to archive`.  Every other chat keeps the wording above.
 
 If the full scoped gate passes and a session log was written, end with exactly:
 
